@@ -1,0 +1,2 @@
+C:/Users/Abhiram/OneDrive/Desktop/FOOD_APP/FrontEndDesigns/food_app/android/app/.cxx/Debug/15226hf5/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/Abhiram/OneDrive/Desktop/FOOD_APP/FrontEndDesigns/food_app/android/app/.cxx/Debug/15226hf5/armeabi-v7a/CMakeFiles/rebuild_cache.dir

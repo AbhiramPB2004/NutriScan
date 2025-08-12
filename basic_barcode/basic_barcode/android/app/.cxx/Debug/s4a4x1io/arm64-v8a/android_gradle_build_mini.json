@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "C:\\Users\\Abhiram\\OneDrive\\Desktop\\FLUTTER DEV\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\groovy\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\Abhiram\\AppData\\Local\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\Abhiram\\OneDrive\\Desktop\\FOOD_APP\\basic_barcode\\basic_barcode\\android\\app\\.cxx\\Debug\\s4a4x1io\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\Abhiram\\AppData\\Local\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\Abhiram\\OneDrive\\Desktop\\FOOD_APP\\basic_barcode\\basic_barcode\\android\\app\\.cxx\\Debug\\s4a4x1io\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

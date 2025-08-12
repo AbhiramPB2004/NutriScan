@@ -1,0 +1,2 @@
+C:/Users/Abhiram/OneDrive/Desktop/FOOD_APP/basic_barcode/basic_barcode/android/app/.cxx/Debug/s4a4x1io/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/Abhiram/OneDrive/Desktop/FOOD_APP/basic_barcode/basic_barcode/android/app/.cxx/Debug/s4a4x1io/armeabi-v7a/CMakeFiles/rebuild_cache.dir

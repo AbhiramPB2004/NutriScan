@@ -1,0 +1,2 @@
+C:/Users/Abhiram/OneDrive/Desktop/New folder/FrontEndDesigns/food_app/android/app/.cxx/Debug/2j1l5qv1/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/Abhiram/OneDrive/Desktop/New folder/FrontEndDesigns/food_app/android/app/.cxx/Debug/2j1l5qv1/x86_64/CMakeFiles/rebuild_cache.dir
